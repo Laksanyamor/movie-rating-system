@@ -27,7 +27,7 @@ DB_CONFIG = {
     "port": int(os.getenv("MYSQL_PORT", "3306")),
     "user": os.getenv("MYSQL_USER", "root"),
     "password": os.getenv("MYSQL_PASSWORD", ""),
-    "database": os.getenv("MYSQL_DATABASE", "movie_rating_system"),
+    "database": os.getenv("MYSQL_DATABASE", "movie_rating_system_final"),
 }
 
 # Change this if your extracted MovieLens folder is elsewhere.
